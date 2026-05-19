@@ -1,0 +1,8 @@
+{
+  "name": "Nomad Gear",
+  "description": "Premium camping equipment rental platform featuring curated gear kits for breathtaking outdoor adventures.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
